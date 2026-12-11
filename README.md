@@ -1,227 +1,83 @@
-<div align="center">
+<p>
+<a href="https://rynix.com.tr"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/still-night.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/still-day.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/boom-night.webp"><img src="assets/boom-day.webp" width="846" alt="The name Rynix built from blocks on a floating island. A creeper drops in, blows it up, and then the whole thing rewinds."></picture></a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111111,45:ff7a00,100:ffb000&text=Murat%20%2F%20Rynix&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Minecraft%20Setups%20and%20Plugin%20Developer%20%E2%80%A2%20System%20Architect&descAlignY=58&descSize=17&animation=fadeIn"/>
+Hi, I'm Murat, or Rynix online. I've been writing code since 2020. It was Discord bots back then, and now it's mostly things for Minecraft servers. I usually do the whole job myself, from the database to the box it runs on. Most of it goes out under [Nexuby](https://nexuby.net.tr).
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF9800&center=true&vCenter=true&width=700&lines=Building+things+since+2020.;Backend+%E2%80%A2+APIs+%E2%80%A2+Minecraft;TypeScript+%E2%80%A2+Java+%E2%80%A2+Node.js;Turning+ideas+into+real+products." />
-</a>
+## <img src="assets/brick.webp" width="36" height="36" align="top" alt=""> MCAPI.TR
 
-<br><br>
+A [server status API](https://mcapi.tr). Give it an address and you get players, version, MOTD, ping and icon back. It doesn't ask for an account or a key.
 
-<a href="https://nexuby.net.tr">
-<img src="https://img.shields.io/badge/NEXUBY-FF8C00?style=for-the-badge&logo=firefoxbrowser&logoColor=white"/>
-</a>
-<a href="https://github.com/Rynix01">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://youtube.com/@rynixdev">
-<img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
-<a href="https://discord.com/users/1028771305505423370">
-<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
-</div>
-
-<br>
-
-## `> whoami`
-
-```yaml
-name: Murat
-alias: Rynix
-location: Türkiye
-
-focus:
-  - Backend Development
-  - Minecraft Development
-  - APIs & Web Services
-  - Infrastructure
-  - Product Development
-
-currently_building:
-  - Nexuby
-  - MCAPI.TR
-  - MCTOOLS.TR
-
-languages:
-  - TypeScript
-  - JavaScript
-  - Java
-  - Python
-
-motto: "Build it. Break it. Understand it. Build it better."
+```console
+$ curl https://mcapi.tr/api/v1/text/mc.hypixel.net/players
+18350
 ```
 
-<br>
+It can draw, too. This is Hypixel right now:
 
-## ⚡ About Me
+[![Current status of mc.hypixel.net](https://mcapi.tr/api/v1/banner/mc.hypixel.net)](https://mcapi.tr/mc.hypixel.net)
 
-I've been building software since **2020**.
+- Java, old Java and Bedrock, including [NetherNet](https://mcapi.tr/bedrock-nethernet) servers that no longer answer a normal ping
+- Up to 50 servers in one request
+- Player history for the last 24 hours, 7 days or 30 days
+- A [connection check](https://mcapi.tr/diagnostics) for when a server won't let you in
+- Badges, widgets and a [banner editor](https://mcapi.tr/banner-editor)
 
-What started with Discord bots eventually turned into backend systems, web applications, Minecraft plugins, APIs, infrastructure and complete software products.
+| Use it from | How |
+| --- | --- |
+| [Node.js](https://github.com/Rynix01/mcapitr-minecraft-server-status-node) | `npm install mcapitr` |
+| [Python](https://github.com/Rynix01/mcapitr-minecraft-server-status-python) | `pip install mcapitr` |
+| Discord | [a bot you host yourself](https://github.com/Nexuby/minecraft-server-status-discord-bot) |
+| Anything else | [API docs](https://mcapi.tr/api-docs) |
 
-I enjoy working on projects where I can control the entire architecture — from the backend and database to deployment and production infrastructure.
+## <img src="assets/plank.webp" width="36" height="36" align="top" alt=""> Live Server Browser
 
-Today, most of my work revolves around **Nexuby Software Services** and products built for developers, Minecraft communities and server owners.
+A client mod that adds a server browser to Minecraft's multiplayer screen, using data from MCAPI.TR.
 
-<br>
+<p>
+<img src="assets/mod-discover.webp" height="380" alt="The Discover tab, listing servers by player count">
+<img src="assets/mod-compare.webp" height="380" alt="The Compare tab, with three servers on one 24-hour player chart">
+</p>
 
-<div align="center">
+You can look up any address, see how many players it had over the last month, put up to five servers on one chart, and join from there. If a connection fails, the disconnect screen gets a button that tells you which part broke.
 
-### 🧰 Tech Arsenal
+Fabric, NeoForge and Forge, Minecraft 1.21.6 to 26.3. [Source](https://github.com/Nexuby/mcapitr-mod) and [downloads](https://github.com/Nexuby/mcapitr-mod/releases).
 
-<img src="https://skillicons.dev/icons?i=ts,js,nodejs,java,python,nextjs,express,mongodb,mysql,postgres,redis,docker,linux,cloudflare,git,github&perline=8" />
+## <img src="assets/gold.webp" width="36" height="36" align="top" alt=""> NexAuctionHouse
 
-<br><br>
+An [auction house plugin](https://github.com/Rynix01/NexAuctionHouse) for Paper 1.21 and newer. Players can sell at a fixed price or take bids.
 
-<img src="https://img.shields.io/badge/Paper_API-Minecraft-62B47A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Velocity-Proxy-6C63FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Fastify-Backend-111111?style=flat-square&logo=fastify"/>
-<img src="https://img.shields.io/badge/REST-APIs-FF8C00?style=flat-square"/>
-<img src="https://img.shields.io/badge/Redis-Caching-DC382D?style=flat-square&logo=redis"/>
-<img src="https://img.shields.io/badge/Linux-Production-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+| Command | What it does |
+| --- | --- |
+| `/ah sell-all <price>` | list several items at once |
+| `/ah bundle <price>` | sell a pile of items as one listing |
+| `/ah history` | what you bought and sold |
+| `/ah admin migrate <plugin>` | move over from AuctionHouse, CrazyAuctions, zAuctionHouse or AuctionMaster |
 
-</div>
+It works with seven economy plugins, and different listings can use different currencies. Last-second bids are covered by anti-snipe. If the server crashes while you're holding an item on the cursor, you get it back when you log in.
 
-<br>
+## <img src="assets/ore.webp" width="36" height="36" align="top" alt=""> More for servers
 
-## 🚀 Featured Projects
+- **[NexDiscordLink](https://github.com/Nexuby/NexDiscordLink)** (Spigot, Paper 1.16.5+)<br>Links Minecraft accounts to Discord. Syncs roles, bans and nicknames, bridges chat, and adds 2FA with a QR code on an in-game map.
+- **[NexHomes](https://www.spigotmc.org/resources/nexhomes-%E2%9C%A8-gui-hex-colors-icons-mysql-more.130365/)** (Spigot)<br>Homes with a GUI, icons and hex colors.
+- **[NexMC](https://github.com/Rynix01/nexmc)** (Windows, macOS, Linux)<br>Desktop app for setting up and running a server. Installs Java for you and shows live CPU and RAM.
+- **[MCTOOLS.TR](https://mctools.tr)** (Browser)<br>MOTD maker, color codes, startup flags, Spark reports, YAML and JSON checks.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## <img src="assets/tnt.webp" width="36" height="36" align="top" alt=""> Side projects
 
-### 🟠 Nexuby
+- [PluginLens](https://github.com/Rynix01/PluginLens) opens a plugin JAR in your browser and shows what the code touches: network, files, processes, reflection. The file is never uploaded.
+- [Formixel](https://github.com/Rynix01/Formixel) turns a text description of a model into an editable Blockbench file. Still in progress.
+- [OpenStoryTelling](https://github.com/Rynix01/OpenStoryTelling) makes short animated videos out of Turkish stories, with voices, music and subtitles.
+- Some of the old Discord bots are still up: [earthquake info](https://github.com/Rynix01/deprem-bilgi-v14), [tickets](https://github.com/Rynix01/v14-ticket-tool-bot), [raid cleanup](https://github.com/Rynix01/discord-clear-raid-bot).
 
-Software products, developer tools and Minecraft-related systems.
+## What I work with
 
-**Focus**
+- **Languages:** TypeScript, JavaScript, Java, Python
+- **Web:** Node.js, Fastify, Express, Next.js
+- **Minecraft:** Paper, Velocity, Fabric, NeoForge, Forge
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis
+- **Running it:** Linux, Docker, Cloudflare
 
-`Software` `Minecraft` `Web` `Infrastructure`
+## Find me
 
-🌐 **[nexuby.net.tr](https://nexuby.net.tr)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### ⚡ MCAPI.TR
-
-High-performance Minecraft server status API built for simple integrations and high request volumes.
-
-**Stack**
-
-`TypeScript` `Fastify` `API`
-
-🌐 **[MCAPI.TR](https://mcapi.tr)**
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🧰 MCTOOLS.TR
-
-Browser-based tools designed for Minecraft players, developers and server owners.
-
-**Focus**
-
-`Minecraft` `Tools` `Web`
-
-🌐 **[MCTOOLS.TR](https://mctools.tr)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🛒 NexAuctionHouse
-
-A modern marketplace and auction system built for Minecraft servers.
-
-**Features**
-
-`BIN` `Bidding` `Redis` `Multiple Databases` `Multi Economy`
-
-🌐 **[Repo](https://github.com/Rynix01/NexAuctionHouse)**
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🏠 NexHomes
-
-Flexible homes system designed for modern Minecraft servers.
-
-`Java` `Paper API`
-
-🌐 **[SpigotMC](https://www.spigotmc.org/resources/nexhomes-%E2%9C%A8-gui-hex-colors-icons-mysql-more.130365/)**
-</td>
-
-<td width="50%" valign="top">
-
-### 🔗 NexDiscordLink
-
-Connecting Minecraft servers with Discord communities.
-
-`Java` `Discord` `Minecraft`
-
-🌐 **[SpigotMC](https://www.spigotmc.org/resources/nexdiscordlink-advanced-discord-link-plugin.130935/)**
-</td>
-</tr>
-</table>
-
-<br>
-
-## 💬 Discord
-
-<div align="center">
-
-<a href="https://discord.com/users/1028771305505423370">
-<img src="https://lanyard.cnrad.dev/api/1028771305505423370?theme=dark&bg=111111&borderRadius=12px&idleMessage=Probably%20building%20something..." />
-</a>
-
-</div>
-
-<br>
-
-## 📈 Development
-
-<div align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rynix01&theme=github_dark"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rynix01&theme=github_dark"/>
-
-<br>
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rynix01&theme=github_dark"/>
-
-</div>
-
-<br>
-
-## 👀 Visitors
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Rynix01&label=PROFILE+VIEWS&color=ff8c00&style=for-the-badge"/>
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-### `while (alive) { build(); learn(); improve(); }`
-
-<br>
-
-**Thanks for stopping by.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:ffb000,55:ff7a00,100:111111"/>
-
-</div>
+[rynix.com.tr](https://rynix.com.tr), [YouTube](https://youtube.com/@rynixdev), [Discord](https://discord.com/users/1028771305505423370)
